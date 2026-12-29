@@ -1,0 +1,9 @@
+{
+  "name": "gen-mapping-oracle",
+  "private": true,
+  "dependencies": {
+    "@jridgewell/gen-mapping": "0.3.13",
+    "@jridgewell/sourcemap-codec": "1.6.0",
+    "@jridgewell/trace-mapping": "0.3.31"
+  }
+}

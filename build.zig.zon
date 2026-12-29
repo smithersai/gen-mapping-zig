@@ -1,0 +1,13 @@
+.{
+    .name = .gen_mapping,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xe98bb5cba8d97221,
+    .dependencies = .{
+        .codec = .{
+            .url = "https://github.com/smithersai/sourcemap-codec-zig/archive/5ea02bfa822ed01f41f52b173819ba6c16c273be.tar.gz",
+            .hash = "sourcemap_codec-0.1.0-dILwHqJaAACIUDr5e1iIDjRVUIldsPIXsTMk-DWvSBk_",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "tests", "README.md", "CHANGELOG.md", "LICENSE" },
+}
